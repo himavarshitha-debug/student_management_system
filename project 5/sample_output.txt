@@ -1,0 +1,66 @@
+```text
+==============================================
+ STUDENT MANAGEMENT SYSTEM - TEST BENCH
+==============================================
+
+TEST CASE 1: Add Hosteler
+Student added successfully.
+Student Type: Hosteler
+STATUS: PASS
+
+TEST CASE 2: Hosteler Transport Condition
+Student Type: Hosteler
+Transport: Not Applicable
+Transport correctly skipped for hosteler.
+STATUS: PASS
+
+TEST CASE 3: Fee Calculation
+Total Fee: Rs. 60000
+Paid Fee: Rs. 45000
+Pending Fee: Rs. 15000
+Pending fee calculated correctly.
+STATUS: PASS
+
+TEST CASE 4: Multiple Fee Payment History
+Number of Payments: 3
+10-06-2026 -> Rs. 20000
+15-07-2026 -> Rs. 15000
+05-08-2026 -> Rs. 10000
+All payment records stored.
+STATUS: PASS
+
+TEST CASE 5: Attendance
+Attendance: 85.5 %
+Valid attendance percentage.
+STATUS: PASS
+
+TEST CASE 6: Grade Calculation
+Marks: 82
+Grade: A
+Performance: Very Good
+Grade calculation correct.
+STATUS: PASS
+
+TEST CASE 7: Projects and Skills
+Projects: Library Management System, Smart Irrigation
+Skills: Python, Verilog, HTML
+Projects and skills stored correctly.
+STATUS: PASS
+
+TEST CASE 8: Add Day Scholar
+Name: Aisha
+Student Type: Day Scholar
+Transport: College Bus
+Day Scholar transport stored correctly.
+STATUS: PASS
+
+TEST CASE 9: Day Scholar Own Transport
+Student Type: Day Scholar
+Transport: Own Transport
+Own transport stored correctly.
+STATUS: PASS
+
+==============================================
+        ALL TEST CASES COMPLETED
+==============================================
+```
